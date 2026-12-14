@@ -1,16 +1,52 @@
-## Hi there 👋
+### Hi there, I'm [你的名字/昵称] 👋
 
-<!--
-**boluodehai66/boluodehai66** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🌱 **复合型学习者**：日常主攻 **算法竞赛与软件开发**，同时持续整理 **数学推导** 与 **英语精读** 笔记
+- 💻 **技术方向**：Modern C++ 算法实现、Python 深度学习实验、Linux 环境折腾与 Web 全栈开发
+- 🌐 **个人博客（Digital Garden）**：👉 **[你的用户名.github.io](https://你的用户名.github.io)** *(建设中，用来存放长文复盘与学习笔记)*
+- 📂 **刷题归档库**：👉 **[CP-Solutions](https://github.com/你的用户名/CP-Solutions)** *(Codeforces / 洛谷代码与思路沉淀)*
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧭 Learning & Writing Pillars（内容版图）
+
+| 板块 | 核心内容与记录方向 | 主要载体 |
+| :--- | :--- | :--- |
+| **⚡ 算法与编程** | Codeforces / 洛谷卡点复盘、STL 技巧、现代 C++ 模板 | `CP-Solutions` 仓库 & 博客 |
+| **🛠️ 开发与工程** | 深度学习调参记录、全栈项目架构、Linux 排错日志 | GitHub 开源仓库 & 博客 |
+| **📐 数学笔记** | 高等数学、线性代数与概率论的核心定理推导、典型题型拆解 | 个人博客（LaTeX 排版） |
+| **📖 英语积累** | 经典课文与外刊精读、长难句结构分析、地道表达与词汇输出 | 个人博客 & Markdown 笔记 |
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=cpp,python,pytorch,linux,git,docker,vscode,latex,md" />
+  </a>
+</p>
+
+---
+
+### 🔗 Links & Profiles
+
+<p align="left">
+  <a href="https://你的用户名.github.io">
+    <img src="https://img.shields.io/badge/Personal_Blog-Digital_Garden-2EA44F?style=flat-square&logo=readthedocs&logoColor=white" />
+  </a>
+  <a href="https://codeforces.com/profile/你的CF用户名">
+    <img src="https://img.shields.io/badge/Codeforces-你的CF用户名-1F8ACB?style=flat-square&logo=codeforces&logoColor=white" />
+  </a>
+  <a href="https://www.luogu.com.cn/user/你的洛谷UID">
+    <img src="https://img.shields.io/badge/Luogu-你的洛谷用户名-3498DB?style=flat-square" />
+  </a>
+</p>
+
+---
+
+### 📊 GitHub Activity
+
+<p align="left">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=你的用户名&show_icons=true&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=你的用户名&layout=compact&hide_border=true" />
+</p>
