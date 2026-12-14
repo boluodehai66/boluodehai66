@@ -1,7 +1,7 @@
 ### Hi there, I'm 小钰 (boluodehai66) 👋
 
-- 🌱 **复合型学习者**：日常主攻 **算法竞赛与软件开发**，同时系统整理 **408 考研专业课**、**数学推导** 与 **英语精读** 笔记
-- 💻 **技术方向**：Modern C++ 算法实现、Python 深度学习实验、Linux 环境折腾与 Web 全栈开发
+- 🌱 **复合型学习者**：日常主攻 **算法竞赛与软件开发**，同时系统整理 **408 考研专业课**、**考研数学** 与 **考研英语** 笔记
+- 💻 **技术方向**：Modern C++ 算法实现、Python 深度学习实验、Linux 环境折腾与 Web 全栈开发、Agent开发
 - 🌐 **个人博客（Digital Garden）**：👉 **[boluodehai66.github.io](https://boluodehai66.github.io)** *(建设中，用来存放长文复盘与学习笔记)*
 - 📂 **刷题归档库**：👉 **[CP-Solutions](https://github.com/boluodehai66/CP-Solutions)** *(Codeforces / 洛谷代码与思路沉淀)*
 
